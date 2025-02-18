@@ -30,3 +30,11 @@ Additional useful commands include `tar` (file compression), `scp` (secure copy)
 ## Server Management
 Linux servers require monitoring, security hardening, and performance tuning. Configuring firewall rules (`iptables`, `firewalld`), setting up logging (`journalctl`, `syslog`), and monitoring system performance (`vmstat`, `iostat`) ensure efficient server management. Regular updates and security patches keep the system secure and stable.
 
+
+## What is Open Source?  
+
+Open Source refers to software whose source code is publicly available for anyone to view, modify, and distribute. Unlike proprietary software, where the code is restricted, open-source projects encourage collaboration, transparency, and community-driven development. Some well-known open-source software includes Linux, Docker, Kubernetes, and Git.  
+
+Since I am using an RHEL-based platform, open-source software plays a crucial role in my work. RHEL itself is based on open-source principles, with CentOS Stream and Fedora acting as upstream projects. Many essential DevOps tools, such as Ansible, Podman (a daemonless alternative to Docker), and OpenShift, are open-source and widely used in enterprise environments.  
+
+In my experience, using open-source tools in DevOps has provided flexibility and cost savings. For example, I have used Ansible for configuration management instead of commercial tools, allowing me to automate server provisioning and software installation across multiple environments. Similarly, Podman has helped manage containers without requiring a running daemon, which is useful for RHEL-based distributions with strict security policies. However, one challenge with open-source tools is ensuring proper security and stability, as they require continuous updates and adherence to best practices. In an enterprise setting, we mitigate these risks by using RHEL's official repositories, applying security patches regularly, and following Red Hat’s recommendations for system hardening.
